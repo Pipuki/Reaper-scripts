@@ -1,0 +1,18 @@
+{
+  "schema": "codex.loop_sampler.selection.v1",
+  "createdAt": 1779651015,
+  "projectPath": "",
+  "trackName": "Track 1",
+  "samplePath": "D:\\Music Production\\Sample libraries\\Sound FX\\Sound Ideas - Series 6000 Extension III Sound Effects Library\\6071\\ 02 - All Terrain Vehicle 450 cc ATV 4x4 - False Start. Three Attempts. from Exhaust 0.wav",
+  "sampleName": " 02 - All Terrain Vehicle 450 cc ATV 4x4 - False Start. Three Attempts. from Exhaust 0.wav",
+  "sourceLengthSeconds": 11.5333333333,
+  "itemPositionSeconds": 61.3508779018,
+  "itemLengthSeconds": 2.00802500849,
+  "takeStartOffsetSeconds": 0.413377901815,
+  "takePlayrate": 1,
+  "sampleStartSeconds": 0.413377901815,
+  "sampleEndSeconds": 2.42140291031,
+  "hasLoop": true,
+  "loopStartSeconds": 0.93353932671,
+  "loopEndSeconds": 1.42520139207
+}
